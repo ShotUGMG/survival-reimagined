@@ -1,0 +1,28 @@
+{
+  "_fv": 89,
+  "_type": "jeirecipe",
+  "definition": {
+    "category": "alloy_forge",
+    "ingredients": [
+      "CUSTOM:AdvancedReactorRod",
+      "CUSTOM:IngotMold",
+      "CUSTOM:RoughCopper",
+      "TAG:survival_reimagined:jei_empty_tag"
+    ],
+    "integers": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "strings": [],
+    "recipetype": "AlloyForge",
+    "results": [
+      "Items.COPPER_INGOT"
+    ],
+    "resultCounts": [
+      1
+    ],
+    "count": 0
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "_fv": 89,
+  "_type": "jeirecipe",
+  "definition": {
+    "category": "alloy_forge",
+    "ingredients": [
+      "CUSTOM:AdvancedReactorRod",
+      "TAG:c:alloy_block/tin_items",
+      "TAG:c:alloy_block/tin_items",
+      "CUSTOM:BlockPackagingUpgrade"
+    ],
+    "integers": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "strings": [],
+    "recipetype": "AlloyForge",
+    "results": [
+      "CUSTOM:BlockOfTin"
+    ],
+    "resultCounts": [
+      2
+    ],
+    "count": 0
+  }
+}

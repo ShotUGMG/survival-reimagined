@@ -1,0 +1,36 @@
+{
+  "required": true,
+  "package": "net.mcreator.survivalreimagined.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "NoiseGeneratorSettingsMixin",
+    "BiomeSourcePresetMixin",
+    "RuneOnItemMixin",
+    "DimensionTypesMixin",
+    "RockTypeMixin",
+    "NoiseBasedChunkGeneratorMixin",
+    "CancelTillingMixin",
+    "ComposterDropMixin",
+    "ItemstackFixForMeatItemsMixin",
+    "CaveDarknessMixin",
+    "HideExperimentalWarningMixin",
+    "SkyRotationMixin",
+    "BlockSoundOverrideMixin",
+    "ComposterHopperCheckMixin",
+    "ComposterHopperMixin"
+  ],
+  "client": [
+    "PlayerAnimationMixin",
+    "PlayerAnimationRendererMixin",
+    "ItemInHandLayerMixin",
+    "CameraAccessor",
+    "EntityRenderDispatcherMixin",
+    "LivingEntityRendererMixin",
+    "ItemInHandRendererMixin",
+    "LevelRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "minVersion": "0.8.4"
+}

@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "dripstone_caves",
+  "features": "survival_reimagined:extra_native_copper",
+  "step": "underground_ores"
+}

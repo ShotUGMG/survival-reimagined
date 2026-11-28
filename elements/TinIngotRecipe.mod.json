@@ -1,0 +1,29 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:TinNugget",
+      "CUSTOM:TinNugget",
+      "CUSTOM:TinNugget",
+      "CUSTOM:TinNugget",
+      "CUSTOM:TinNugget",
+      "CUSTOM:TinNugget",
+      "CUSTOM:TinNugget",
+      "CUSTOM:TinNugget",
+      "CUSTOM:TinNugget"
+    ],
+    "recipeReturnStack": "CUSTOM:RoughTin",
+    "name": "tin_ingot_recipe",
+    "namespace": "mod"
+  }
+}

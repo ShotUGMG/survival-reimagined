@@ -1,0 +1,24 @@
+{
+  "_fv": 89,
+  "_type": "jeirecipe",
+  "definition": {
+    "category": "campfire_jei",
+    "ingredients": [
+      "TAG:c:campfire/raw",
+      "TAG:c:campfire/raw",
+      "TAG:c:campfire/raw",
+      "TAG:c:campfire/raw",
+      "TAG:c:campfire_fuels"
+    ],
+    "integers": [],
+    "strings": [],
+    "recipetype": "CampfireJEI",
+    "results": [
+      "CUSTOM:Heart"
+    ],
+    "resultCounts": [
+      1
+    ],
+    "count": 0
+  }
+}

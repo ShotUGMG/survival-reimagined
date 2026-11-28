@@ -1,0 +1,29 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "TAG:c:tools/saw",
+      "TAG:survival_reimagined:radiated_logs",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:RadiatedPlank",
+    "name": "radiated_planks_recipe",
+    "namespace": "mod"
+  }
+}

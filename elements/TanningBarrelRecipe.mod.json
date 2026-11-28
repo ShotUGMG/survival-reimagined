@@ -1,0 +1,26 @@
+{
+  "_fv": 89,
+  "_type": "jeirecipe",
+  "definition": {
+    "category": "tanning_barrel_jei",
+    "ingredients": [
+      "Items.WATER_BUCKET",
+      "CUSTOM:QuickLime",
+      "CUSTOM:DriedHide",
+      "TAG:c:tanning/makes_tannin",
+      "CUSTOM:PreparedHide"
+    ],
+    "integers": [],
+    "strings": [],
+    "recipetype": "TanningBarrelJEI",
+    "results": [
+      "CUSTOM:PreparedHide",
+      "Items.LEATHER"
+    ],
+    "resultCounts": [
+      1,
+      1
+    ],
+    "count": 0
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "_fv": 89,
+  "_type": "jeirecipe",
+  "definition": {
+    "category": "alloy_forge",
+    "ingredients": [
+      "CUSTOM:AdvancedReactorRod",
+      "CUSTOM:NetheriteScrapBlock",
+      "TAG:c:alloy_block/gold_items",
+      "CUSTOM:BlockPackagingUpgrade"
+    ],
+    "integers": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "strings": [],
+    "recipetype": "AlloyForge",
+    "results": [
+      "Blocks.NETHERITE_BLOCK"
+    ],
+    "resultCounts": [
+      1
+    ],
+    "count": 0
+  }
+}

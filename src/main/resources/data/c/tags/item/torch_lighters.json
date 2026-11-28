@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:torch",
+    "survival_reimagined:fire_starter",
+    "survival_reimagined:lit_crude_torch",
+    "minecraft:flint_and_steel",
+    "minecraft:fire_charge"
+  ]
+}

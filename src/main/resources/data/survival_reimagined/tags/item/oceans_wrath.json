@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "#c:rmi_infusable/weapon",
+      "required": false
+    }
+  ]
+}

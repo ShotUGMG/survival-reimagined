@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "survival_reimagined:blocks/crude_torch",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "survival_reimagined:crude_torch",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "survival_reimagined:crude_torch",
+              "properties": {
+                "lit": "false"
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "survival_reimagined:lit_crude_torch",
+          "conditions": [
+            {
+              "condition": "minecraft:block_state_property",
+              "block": "survival_reimagined:crude_torch",
+              "properties": {
+                "lit": "true"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

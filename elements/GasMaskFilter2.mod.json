@@ -1,0 +1,29 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:HempMesh",
+      "",
+      "",
+      "CUSTOM:UsedFilter",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:GasMaskFilter",
+    "name": "gas_mask_filter_2",
+    "namespace": "mod"
+  }
+}

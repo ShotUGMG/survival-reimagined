@@ -1,0 +1,47 @@
+
+{
+  "values": {
+    "survival_reimagined:wheat_seeds": {
+      "chance": 0.3
+    },
+    "survival_reimagined:hemp_seeds": {
+      "chance": 0.3
+    },
+    "survival_reimagined:corn_seeds": {
+      "chance": 0.3
+    },
+    "survival_reimagined:rye_seeds": {
+      "chance": 0.3
+    },
+    "survival_reimagined:spelt_seeds": {
+      "chance": 0.3
+    },
+    "survival_reimagined:carrot": {
+      "chance": 0.65
+    },
+    "survival_reimagined:corn": {
+      "chance": 0.65
+    },
+    "survival_reimagined:corn_on_the_cob": {
+      "chance": 0.65
+    },
+    "survival_reimagined:potato": {
+      "chance": 0.65
+    },
+    "survival_reimagined:hemp_leaf": {
+      "chance": 0.65
+    },
+    "survival_reimagined:rye": {
+      "chance": 0.65
+    },
+    "survival_reimagined:spelt": {
+      "chance": 0.65
+    },
+    "survival_reimagined:strawberry": {
+      "chance": 0.65
+    },
+    "survival_reimagined:raspberry": {
+      "chance": 0.65
+    }
+  }
+}

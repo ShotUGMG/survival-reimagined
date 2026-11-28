@@ -1,0 +1,29 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "TAG:c:planks/single",
+      "Items.LEATHER",
+      "TAG:c:planks/single",
+      "TAG:c:planks/single",
+      "Blocks.PLANKS",
+      "TAG:c:planks/single",
+      "TAG:c:planks/single",
+      "TAG:c:planks/single",
+      "TAG:c:planks/single"
+    ],
+    "recipeReturnStack": "Blocks.CRAFTING_TABLE",
+    "name": "crafting_table",
+    "namespace": "minecraft"
+  }
+}

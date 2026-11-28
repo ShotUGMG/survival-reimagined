@@ -1,0 +1,74 @@
+{
+  "_fv": 89,
+  "_type": "jeirecipetype",
+  "definition": {
+    "textureSelector": "aaf_gui.png",
+    "width": 255,
+    "height": 86,
+    "icon": "CUSTOM:AdvancedAlloyForge",
+    "craftingtables": [
+      "CUSTOM:AdvancedAlloyForge"
+    ],
+    "enableCraftingtable": true,
+    "enableIntList": true,
+    "enableStringList": false,
+    "disableJeiBorder": false,
+    "title": "Alloy Forge",
+    "slotList": [
+      {
+        "type": "INPUT",
+        "x": 8,
+        "y": 57,
+        "slotid": 0
+      },
+      {
+        "type": "INPUT",
+        "x": 71,
+        "y": 39,
+        "slotid": 1
+      },
+      {
+        "type": "INPUT",
+        "x": 89,
+        "y": 39,
+        "slotid": 2
+      },
+      {
+        "type": "INPUT",
+        "x": 199,
+        "y": 21,
+        "slotid": 3
+      },
+      {
+        "type": "OUTPUT",
+        "x": 134,
+        "y": 39,
+        "slotid": 0
+      }
+    ],
+    "components": [
+      {
+        "type": "jei_sprite",
+        "data": {
+          "updateInterval": 10,
+          "sprite": "arrow2-sheet.png",
+          "spritesCount": 15,
+          "spriteIndex": {
+            "fixedValue": 0.0,
+            "name": ""
+          },
+          "x": 198,
+          "y": 146,
+          "locked": false
+        }
+      }
+    ],
+    "gridSettings": {
+      "sx": 18,
+      "sy": 18,
+      "ox": 11,
+      "oy": 15,
+      "snapOnGrid": false
+    }
+  }
+}

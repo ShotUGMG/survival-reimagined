@@ -1,0 +1,29 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:AcaciaPlank",
+      "CUSTOM:AcaciaPlank",
+      "",
+      "CUSTOM:AcaciaPlank",
+      "CUSTOM:AcaciaPlank"
+    ],
+    "recipeReturnStack": "Blocks.PLANKS#4",
+    "name": "acacia_planks_block",
+    "namespace": "mod"
+  }
+}

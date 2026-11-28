@@ -1,0 +1,29 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "CUSTOM:RadiantPlanks",
+      "CUSTOM:RadiantPlanks",
+      "",
+      "CUSTOM:RadiantPlanks",
+      "CUSTOM:RadiantPlanks",
+      "",
+      "CUSTOM:RadiantPlanks",
+      "CUSTOM:RadiantPlanks"
+    ],
+    "recipeReturnStack": "CUSTOM:RadiantDoor",
+    "name": "radiated_door",
+    "namespace": "mod"
+  }
+}

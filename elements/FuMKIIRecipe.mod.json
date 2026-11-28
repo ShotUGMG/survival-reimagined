@@ -1,0 +1,29 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "CUSTOM:TitaniumIngot",
+      "CUSTOM:TitaniumIngot",
+      "CUSTOM:TitaniumIngot",
+      "CUSTOM:TitaniumIngot",
+      "CUSTOM:FuelUpgrade",
+      "CUSTOM:TitaniumIngot",
+      "CUSTOM:TitaniumIngot",
+      "CUSTOM:TitaniumIngot",
+      "CUSTOM:TitaniumIngot"
+    ],
+    "recipeReturnStack": "CUSTOM:FuelUpgradeMKII",
+    "name": "fu_mkii_recipe",
+    "namespace": "mod"
+  }
+}

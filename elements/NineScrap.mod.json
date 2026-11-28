@@ -1,0 +1,29 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 9,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:NetheriteScrapBlock",
+      "",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "Items.NETHERITE_SCRAP",
+    "name": "nine_scrap",
+    "namespace": "mod"
+  }
+}

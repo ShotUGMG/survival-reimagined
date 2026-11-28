@@ -1,0 +1,29 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:SandPile",
+      "CUSTOM:SandPile",
+      "",
+      "CUSTOM:SandPile",
+      "CUSTOM:SandPile"
+    ],
+    "recipeReturnStack": "Blocks.SAND#0",
+    "name": "sand_recipe",
+    "namespace": "mod"
+  }
+}

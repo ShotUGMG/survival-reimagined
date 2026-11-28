@@ -1,0 +1,29 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "CUSTOM:CherryPlank",
+      "CUSTOM:CherryPlank",
+      "",
+      "CUSTOM:CherryPlank",
+      "CUSTOM:CherryPlank",
+      "",
+      "CUSTOM:CherryPlank",
+      "CUSTOM:CherryPlank"
+    ],
+    "recipeReturnStack": "Blocks.CHERRY_DOOR",
+    "name": "cherry_door",
+    "namespace": "mod"
+  }
+}

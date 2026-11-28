@@ -1,0 +1,20 @@
+{
+  "_fv": 89,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Binding Sculk",
+    "icon": "binding_sculk",
+    "color": {
+      "value": -16563888,
+      "falpha": 0.0
+    },
+    "isInstant": false,
+    "mobEffectCategory": "HARMFUL",
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "isCuredbyHoney": false,
+    "modifiers": [],
+    "onActiveTick": "BindingSculkOnEffectActiveTick",
+    "activeTickCondition": "BindingSculkActiveTickCondition"
+  }
+}

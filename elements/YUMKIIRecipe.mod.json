@@ -1,0 +1,29 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "Items.DIAMOND",
+      "",
+      "Items.DIAMOND",
+      "CUSTOM:YieldUpgrade",
+      "Items.DIAMOND",
+      "",
+      "Items.DIAMOND",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:YieldUpgradeMKII",
+    "name": "yumkii_recipe",
+    "namespace": "mod"
+  }
+}

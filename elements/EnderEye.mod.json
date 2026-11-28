@@ -1,0 +1,29 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "Items.ENDER_PEARL",
+      "",
+      "",
+      "CUSTOM:EyeOfEnderFusionDust",
+      "",
+      "",
+      "Items.BLAZE_POWDER"
+    ],
+    "recipeReturnStack": "Items.ENDER_EYE",
+    "name": "ender_eye",
+    "namespace": "minecraft"
+  }
+}

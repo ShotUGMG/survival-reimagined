@@ -1,0 +1,19 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Blasting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 1.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "blastingInputStack": "TAG:c:metal_rocks/copper_nuggets",
+    "blastingReturnStack": "CUSTOM:CopperNugget",
+    "name": "blastcoppernuggets",
+    "namespace": "mod"
+  }
+}

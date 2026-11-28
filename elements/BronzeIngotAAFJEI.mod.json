@@ -1,0 +1,28 @@
+{
+  "_fv": 89,
+  "_type": "jeirecipe",
+  "definition": {
+    "category": "alloy_forge",
+    "ingredients": [
+      "CUSTOM:AdvancedReactorRod",
+      "TAG:c:alloy/copper_items",
+      "TAG:c:alloy/tin_items",
+      "TAG:survival_reimagined:jei_empty_tag"
+    ],
+    "integers": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "strings": [],
+    "recipetype": "AlloyForge",
+    "results": [
+      "CUSTOM:BronzeIngot"
+    ],
+    "resultCounts": [
+      2
+    ],
+    "count": 0
+  }
+}

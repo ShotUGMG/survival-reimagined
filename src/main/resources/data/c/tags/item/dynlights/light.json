@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:torch",
+    "survival_reimagined:lit_crude_torch",
+    "minecraft:soul_torch"
+  ]
+}

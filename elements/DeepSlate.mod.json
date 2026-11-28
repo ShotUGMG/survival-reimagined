@@ -1,0 +1,29 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "BUILDING",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:DeepslateRock",
+      "CUSTOM:DeepslateRock",
+      "",
+      "CUSTOM:DeepslateRock",
+      "CUSTOM:DeepslateRock"
+    ],
+    "recipeReturnStack": "Blocks.COBBLED_DEEPSLATE",
+    "name": "deep_slate",
+    "namespace": "mod"
+  }
+}

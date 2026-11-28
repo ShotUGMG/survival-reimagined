@@ -1,0 +1,29 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 8,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "TAG:regions_unexplored:barked/blackwood_logs",
+      "TAG:c:tools/saw"
+    ],
+    "recipeReturnStack": "CUSTOM:BlackwoodPlank",
+    "name": "blackwood_planks_saw",
+    "namespace": "mod"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "_fv": 89,
+  "_type": "jeirecipe",
+  "definition": {
+    "category": "alloy_forge",
+    "ingredients": [
+      "CUSTOM:AdvancedReactorRod",
+      "TAG:c:alloy_block/copper_items",
+      "TAG:c:alloy_block/copper_items",
+      "CUSTOM:BlockPackagingUpgrade"
+    ],
+    "integers": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "strings": [],
+    "recipetype": "AlloyForge",
+    "results": [
+      "Blocks.COPPER_BLOCK"
+    ],
+    "resultCounts": [
+      2
+    ],
+    "count": 0
+  }
+}

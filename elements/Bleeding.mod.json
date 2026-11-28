@@ -1,0 +1,21 @@
+{
+  "_fv": 89,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Bleeding",
+    "icon": "bleed",
+    "color": {
+      "value": -2935242,
+      "falpha": 0.0
+    },
+    "isInstant": false,
+    "mobEffectCategory": "HARMFUL",
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "isCuredbyHoney": false,
+    "modifiers": [],
+    "onStarted": "BleedingEffectStartedapplied",
+    "onActiveTick": "BleedingOnEffectActiveTick",
+    "activeTickCondition": "BleedingActiveTickCondition"
+  }
+}

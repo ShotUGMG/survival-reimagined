@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "snowy=true": {
+      "model": "survival_reimagined:block/high_fertility_grass_0"
+    },
+    "snowy=false": {
+      "model": "survival_reimagined:block/high_fertility_grass"
+    }
+  }
+}

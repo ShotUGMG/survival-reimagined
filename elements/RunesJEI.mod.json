@@ -1,0 +1,21 @@
+{
+  "_fv": 89,
+  "_type": "jeirecipe",
+  "definition": {
+    "category": "magic_infuser",
+    "ingredients": [
+      "TAG:c:rmi_infusable",
+      "TAG:c:runes"
+    ],
+    "integers": [],
+    "strings": [],
+    "recipetype": "MagicInfuser",
+    "results": [
+      "Items.DYE#4"
+    ],
+    "resultCounts": [
+      1
+    ],
+    "count": 0
+  }
+}

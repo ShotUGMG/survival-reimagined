@@ -1,0 +1,29 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "",
+      "CUSTOM:CoarseDirtPile",
+      "CUSTOM:CoarseDirtPile",
+      "",
+      "CUSTOM:CoarseDirtPile",
+      "CUSTOM:CoarseDirtPile"
+    ],
+    "recipeReturnStack": "Blocks.DIRT#1",
+    "name": "coarse_dirt_recipe",
+    "namespace": "mod"
+  }
+}

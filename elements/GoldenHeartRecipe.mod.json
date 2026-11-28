@@ -1,0 +1,29 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "Items.GOLD_INGOT",
+      "Blocks.GOLD_BLOCK",
+      "Items.GOLD_INGOT",
+      "Blocks.GOLD_BLOCK",
+      "CUSTOM:RubyHeart",
+      "Blocks.GOLD_BLOCK",
+      "Items.GOLD_INGOT",
+      "Blocks.GOLD_BLOCK",
+      "Items.GOLD_INGOT"
+    ],
+    "recipeReturnStack": "CUSTOM:GoldHeart",
+    "name": "golden_heart_recipe",
+    "namespace": "mod"
+  }
+}

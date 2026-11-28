@@ -1,0 +1,21 @@
+{
+  "_fv": 89,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Radiation",
+    "icon": "radiation_logo",
+    "color": {
+      "value": -5258644,
+      "falpha": 0.0
+    },
+    "isInstant": false,
+    "mobEffectCategory": "HARMFUL",
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": false,
+    "isCuredbyHoney": false,
+    "modifiers": [],
+    "onStarted": "RadiationEffectStartedapplied",
+    "onActiveTick": "RadiationOnEffectActiveTick",
+    "activeTickCondition": "RadiationActiveTickCondition"
+  }
+}

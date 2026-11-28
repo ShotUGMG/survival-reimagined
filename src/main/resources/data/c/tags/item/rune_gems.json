@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:lapis_lazuli",
+    "survival_reimagined:sapphire",
+    "minecraft:emerald",
+    "survival_reimagined:amber",
+    "minecraft:diamond",
+    "survival_reimagined:ruby"
+  ]
+}

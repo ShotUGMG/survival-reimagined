@@ -1,0 +1,29 @@
+{
+  "_fv": 89,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 3,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "CUSTOM:WisteriaPlanks",
+      "Items.STICK",
+      "CUSTOM:WisteriaPlanks",
+      "CUSTOM:WisteriaPlanks",
+      "Items.STICK",
+      "CUSTOM:WisteriaPlanks"
+    ],
+    "recipeReturnStack": "CUSTOM:WisteriaFence",
+    "name": "wisteria_fences_recipe",
+    "namespace": "mod"
+  }
+}
