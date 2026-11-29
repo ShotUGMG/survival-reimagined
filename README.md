@@ -1,4 +1,3 @@
-here's the log so far 
 
 Notes: Create compat currently not ported, This log is rushed because I don't 100 what was added. this list are additions over the last 10 months that i can remember
 - New Mod icon
