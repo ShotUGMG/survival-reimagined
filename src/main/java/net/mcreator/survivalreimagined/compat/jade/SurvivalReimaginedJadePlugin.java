@@ -31,6 +31,7 @@ public final class SurvivalReimaginedJadePlugin implements IWailaPlugin {
         registration.registerBlockDataProvider(CampfireJadeProvider.INSTANCE, CampfireBlockEntity.class);
         registration.registerBlockDataProvider(RuneMagicInfuserJadeProvider.INSTANCE, RuneMagicInfuserBlockEntity.class);
         registration.registerBlockDataProvider(TanningBarrelJadeProvider.INSTANCE, TanningBarrelBlockEntity.class);
+        registration.registerBlockDataProvider(CrudeTorchJadeProvider.INSTANCE, CrudeTorchBlockEntity.class);
 
 
         registration.registerItemStorage(InventoryJadeProvider.INSTANCE, ForgeBlockEntity.class);
@@ -52,6 +53,7 @@ public final class SurvivalReimaginedJadePlugin implements IWailaPlugin {
         registration.registerBlockComponent(DryingRackJadeProvider.INSTANCE, DryingRackBlock.class);
         registration.registerBlockComponent(MetalRefiningTableJadeProvider.INSTANCE, MetalRefiningTableBlock.class);
         registration.registerBlockComponent(CampfireJadeProvider.INSTANCE, CampfireBlock.class);
+        registration.registerBlockComponent(CrudeTorchJadeProvider.INSTANCE, CrudeTorchBlock.class);
         registration.registerBlockComponent(RuneMagicInfuserJadeProvider.INSTANCE, RuneMagicInfuserBlock.class);
         registration.registerBlockComponent(TanningBarrelJadeProvider.INSTANCE, TanningBarrelBlock.class);
         registration.registerItemStorageClient(InventoryJadeProvider.INSTANCE);
