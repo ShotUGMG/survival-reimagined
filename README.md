@@ -1,129 +1,37 @@
-#  Survival Reimagined 1.3.0 Update
-## Generation and Ores
->  Increased generation depth from -64 to -256
+here's the log so far 
 
-> Added Volcanic Layer and Kimberlite Layer
-- Volcanic layer generates below -64
-- Kimberlite layer generates below -128
+Notes: Create compat currently not ported, This log is rushed because I don't 100 what was added. this list are additions over the last 10 months that i can remember
+- New Mod icon
 
->  Ores are now visually real-world accurate:
-1. Copper Ores
-   - Malachite
-   - Azurite
-   - Native Copper
-2. Tin Ores
-   - Cassiterite
-3. Iron Ores
-   - Hematite
-   - Magnetite
-4. Managanese Ores
-   - Manganite
-   - Pyrolusite
-5. Gold Ores
-   - Calaverite
-   - Native Gold
-6. Silver Ores (New)
-   - Argentite
-   - Native Silver
-7. Uranium
-  - Uraninite
-  - Uranophane
-8. Titanium
-  - Ilmenite
-9. Lapis Lazuli
-  - Lazurite
-> Added Sulfur and Nitre (Saltpeter)
-  - _Allows crafting of gunpowder if combined with charcoal powder and Mortar & Pestal_
-
-_These varients will display what type of metal it is as a tooltip in-game_
-> Added 3 gem ores
-   - Ruby
-   - Amber
-   - Sapphire
-> Added Basalt and Kimberlite ore varients to most ores
-
-> Added Stone, Deepslate, Basalt, Kimberlite Stalagmites and Stalagtites
-
-## Rune Magic Infuser and Infusing gear
-> Added Runes for Diamond, Emerald, Amber, Sapphire, Ruby, Lapis
-
-> Added Rune Magic Infuser (Functional Block)
-
-_Runes give certain benefits based on what the gem was infused on and what gem was used (Tool, Armor, Weapon)_
-
-## Wisteria Forest
+- Leather Tanning/processing
+- Added QuickLime forge recipe for Leather tanning
+- Food Spoiling got a rework now with a realtime counter and item stages
+- Metal and Gem ores now have unique sounds
+- Added Jade support
+- Revamped JEI support
+- Added a compelete rework to how plants are harvested and grown
+- Added fertilizer items of Nitrogen, Phospurous and Potassium
+- Added Richer soil with differing NPK values. Soil values must stay above 0 to continue crop growth, otherwise the crop dies
+- Added corn, strawberries, raspberries
+- Replaced Composter drop item to Bio Compost
+- Added Bears
+- Bloodmoon Zombie renamed -> Faceless Demon
+- Flesh can now spoil into rotten flesh
+- Horses and Goats can now be skinned
+- Limbs must now be broken to drop bones and meat
+- Crude Torches added, they can burn out
+- Caves are now 100% dark in areas that have no light
+- Reworked how armor is crafted, you now need to make leather armor combined with plates to craft armor pieces
+- Wearing armor now slows down the player
+- Added Rune Infusing
+- Volcanic Layer lava pools can no longer continue into the Kimberlite layer
+- Radiant Forest now has it's own shale pointed stones
 - Added Wisteria Forest
-- Wisteria Wood set
-- Wisteria Spider Lily
-- Wisteria Leaf Litter
-- Wisteria Vines
-
-## Progression
-> Added 16 New Advancements to the progression tree
-
-> Modified some advancements to cause less confusion
-
-> Fixed bugs with a few advancements
-
-## Mod Configuration
-> Config for Bloodmoon
-
-- Option to Enable/Disable Blood Moon
-- Options to tweak chances of Bloodmoon per Moon Phase groups _(Full, New, Quarter, Gibbous, Crescent)_
-- Option to sleep through Blood Moon
-
-> Config for Paranoia/Fear
-
-- Option to Enable/Disable Paranoia/Fear
-- Options to adjust min and max light levels for effect inflict and effect remove.
-
-> Config for Zombification
-- Option to enable/disable Zombification
-- Option to tweak the chance of Zombification inflicting 
-
-> Config for Mechanic Overrides
-
-- Hunger bar changes
-- Hunger Effect changes
-- Mining Speed changes
-  
-> Expiremental Features
-- Option to enable/disable Bleeding status effect _(only crimson arachnid can inflict Bleeding)_
-
-_(Mod uses .toml file, recommended to use a mod to access toml files such as Configured. config file name is srconfig.toml)_
-
-## Compat
-> Integrated compatibility with Dynamic Light's mods (Dynamic Lights, Lamb's Dynamic Lights)
-
-_Holding a torch (or any reasonable light source) with a Dynamic Lights mod installed will now prevent paranoia_
-
-> Added JEI information tab to all Rune Items
-
-> Updated Create compat.
-_Added recipes for Andesite Alloy, modified recipes for Brass Ingot. If Create Mod is installed Zinc will be renamed to Sphalerite_
-
-## Additions/Changes/Bug Fixes
-> Zombification now has a 25% chance of inflicting on the player. Blocking with a shield prevents Zombification.
-
-> Overall Mining Speed changed from 100% (Vanilla) --> 45%
-
-> Tweaked spawnrates of Copper Chunks, Flint and Stone Rocks
-
-> Modified Loot-tables of all metal-based ores
-
-> Tweaked Hunger Effect rates to be more balanced
-
-> Blood Moon
-- Added Crimson Arachnid
-- Added Crimson Thread.
-  _Crimson Thread is now needed to craft Heart of the Bloodmoon_
-- Changed Blood Moon Zombie AI and removed Bloodmoon Zombie SFX
-
-> Flint must now be scraped on a stoney sruface to craft Flint Tool
-
-> Texture changes for Tin and Forge
-
-> Added mossy cobblestone loot table
-
-> Tweaked growth rates of Hemp
- 
+- Added Red Cherry trees with red cherries
+- Added Mandarin Trees with Mandarins
+- Added Banana Trees with bananas
+- Extra Copper can now generate in Dripstone Caves
+- Extra Gold can now generate in Badlands and Deserts
+- Changed Moon and Sun Rotation and orbit paths to mimic that of Earth's
+- Changed Manganese Textures to look less like Silver
+- Added Emerald Geodes
